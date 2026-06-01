@@ -298,27 +298,33 @@ const HorizontalScrollSection = () => {
                 <motion.div style={{ x }} className="flex gap-8 pl-6 md:pl-20">
                     <Card
                         id="01"
-                        title="Ai - Developer"
-                        desc="Worked on developing AI-based solutions including chatbot automation and image classification systems, focusing on improving accuracy, automation efficiency, and real-time application performance."
+                        title="Lead AI Engineer"
+                        desc="Driving end-to-end development of AI products, from document extraction and knowledge retrieval to intelligent decision-support systems."
                         icon={<Brain size={32} />}
                     />
                     <Card
                         id="02"
+                        title="AI Engineer"
+                        desc="Worked on developing AI-based solutions including chatbot automation and image classification systems, focusing on improving accuracy, automation efficiency, and real-time application performance."
+                        icon={<Brain size={32} />}
+                    />
+                    <Card
+                        id="03"
+                        title="AI Automation"
+                        desc="Assisted in building and automating AI-driven workflows using automation tools and APIs, supported chatbot and backend process automation, and contributed to improving efficiency and reliability of automated systems."
+                        icon={<Zap size={32} />}
+                    />
+                    <Card
+                        id="04"
                         title="Data Science Intern"
                         desc="Worked on data preprocessing and machine learning model development, including neural network architectures such as CNNs and RNNs, and supported AI-driven dashboards using Power BI to improve data-driven decision making."
                         icon={<Database size={32} />}
                     />
                     <Card
-                        id="03"
+                        id="05"
                         title="Python Developer"
                         desc=" Worked on building and deploying Python-based AI and ML tools, including API development and user interfaces, contributing to improved scalability, faster development workflows, and increased user engagement."
                         icon={<Code2 size={32} />}
-                    />
-                    <Card
-                        id="04"
-                        title="AI Automation"
-                        desc="Assisted in building and automating AI-driven workflows using automation tools and APIs, supported chatbot and backend process automation, and contributed to improving efficiency and reliability of automated systems."
-                        icon={<Zap size={32} />}
                     />
                 </motion.div>
             </div>

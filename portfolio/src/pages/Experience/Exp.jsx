@@ -4,16 +4,22 @@ import { motion, useScroll, useTransform } from "framer-motion";
 
 const experiences = [
   {
+    company: "INDOCERT",
+    role: "Lead AI Engineer",
+    desc: "Leading the design and deployment of AI-powered document intelligence, RAG systems, and domain-specific advisory solutions.",
+    period: "MAR 2026 - Present",
+  },
+  {
     company: "The DBC Corporation",
-    role: "AI - Developer",
+    role: "AI Engineer",
     desc: "AI Developer focused on creating and deploying real-world AI solutions, including intelligent chatbots, automated workflows, and computer vision systems.",
-    period: "Nov 2025 – Present",
+    period: "AUG 2025 – FEB 2026",
   },
   {
     company: "THE DBC Corporation",
     role: "AI Automation Intern",
     desc: "Focused on building intelligent workflow automations by integrating AI models, APIs, and no-code tools to streamline business processes.",
-    period: "JUL 2025 - OCT 2025",
+    period: "JUN 2025 - AUG 2025",
   },
   {
     company: "RUBIXE",
